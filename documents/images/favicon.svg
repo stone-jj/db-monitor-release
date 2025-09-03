@@ -1,0 +1,16 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Body -->
+  <rect x="50" y="70" width="100" height="80" rx="30" ry="30" fill="#967969" />
+  <!-- Head -->
+  <circle cx="130" cy="90" r="30" fill="#967969" />
+  <rect x="120" y="60" width="20" height="30" fill="#967969" />
+  <!-- Eye -->
+  <circle cx="135" cy="80" r="4" fill="black" />
+  <!-- Ear -->
+  <circle cx="110" cy="70" r="10" fill="#846c5b" />
+  <!-- Nose -->
+  <rect x="145" y="90" width="10" height="5" rx="2" ry="2" fill="#6b564a" />
+  <!-- Legs -->
+  <rect x="65" y="140" width="15" height="20" rx="5" ry="5" fill="#846c5b" />
+  <rect x="115" y="140" width="15" height="20" rx="5" ry="5" fill="#846c5b" />
+</svg>

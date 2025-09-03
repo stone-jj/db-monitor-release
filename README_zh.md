@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://www.dbmonitor.site/"><img src="/images/favicon.svg" alt="banner" width="200px"></a>
+<a href="https://www.dbmonitor.site/"><img src="/documents/images/favicon.svg" alt="banner" width="200px"></a>
 </p>
 
 <p align="center">
