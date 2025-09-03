@@ -1,84 +1,75 @@
 <p align="center">
-<a href="https://huangkj.com/"><img src="documents/images/oramonitor-icon.gif" alt="banner" width="200px"></a>
+<a href="https://www.dbmonitor.site/"><img src="/documents/images/favicon.svg" alt="banner" width="200px"></a>
 </p>
 
 <p align="center">
-<b>The performance monitor for Oracle database</b>
+<b>A Lightweight Oracle Performance Monitoring Tool</b>
 </p>
 
-----
+---
 
-## What is OraMonitor
+## OraMonitor
 
-> English | [中文](README_zh.md)
+[OraMonitor](https://www.dbmonitor.site) is a lightweight Oracle performance monitoring tool. It provides real-time insights into the database system load, including top SQL sorted by wait events, top wait events, active session details, and session blocking analysis, all visualized through an intuitive graphical interface.
 
-[OraMonitor](https://huangkj.com/) is a performance monitor for oracle, it can monitor active load, active sql, 
-top sql and wait events, expensive sql in cursor, blocked sql and sql tunes.
-
-The following screenshots give a close insight into OraMonitor. Please
-check [What is OraMonitor](https://huangkj.com/docs/introduction/what-is-oramonitor/) for further information.
+Below is an overview of OraMonitor's features. For more details, please visit our [official documentation](https://www.dbmonitor.site/docs/).
 
 <table>
   <tr>
-      <td width="50%" align="center"><b>Overview</b></td>
+      <td width="50%" align="center"><b>Dashboard</b></td>
+      <td width="50%" align="center"><b>Active Load Info</b></td>
+  </tr>
+  <tr>
+     <td><img src="/documents/images/dashboard.png" alt="Dashboard"/></td>
+     <td><img src="/documents/images/activity_load_info.png" alt="Active Load Info"/></td>
+  </tr>
+  <tr>
+      <td width="50%" align="center"><b>Top SQL Monitoring</b></td>
       <td width="50%" align="center"><b>SQL Tuning</b></td>
   </tr>
   <tr>
-     <td><img src="documents/images/overview.png" alt=""/></td>
-     <td><img src="documents/images/sql_tuning.png" alt=""/></td>
+     <td><img src="/documents/images/active_sql.png" alt="Top SQL Monitoring"/></td>
+     <td><img src="/documents/images/sql_tuning.png" alt="SQL Tuning"/></td>
   </tr>
   <tr>
-      <td width="50%" align="center"><b>Snapshot</b></td>
-      <td width="50%" align="center"><b>Performance Monitor</b></td>
+      <td width="50%" align="center"><b>AWR Report</b></td>
+      <td width="50%" align="center"><b>Custom AI</b></td>
   </tr>
   <tr>
-     <td><img src="documents/images/snapshot.png" alt=""/></td>
-     <td><img src="documents/images/performance_monitor.png" alt=""/></td>
+     <td><img src="/documents/images/awr_report.png" alt="AWR Report"/></td>
+     <td><img src="/documents/images/custome_ai.png" alt="Custom AI"/></td>
   </tr>
 </table>
 
 ## Features
 
-<details>
-  <summary><b>🕸 Overview Performance</b></summary>
-  Support sysStat the performance metrics of database. <a href="https://huangkj.com/docs//">Learn more</a>.
+<details open>
+  <summary><b>🕸 Overview</b></summary>
+  OraMonitor is a lightweight Oracle performance monitoring tool. It monitors system load in real-time and clearly displays wait events through a graphical interface, helping you quickly identify performance bottlenecks. You can monitor key metrics such as top SQL, wait events, active sessions, and session blocking. Additionally, it supports viewing and analyzing SQL execution plans, managing AWR snapshots, and integrating with major Large Language Models (LLMs) to provide intelligent tuning recommendations. <a href="https://www.dbmonitor.site/docs/">Learn more</a>.
   </details>
 
-<details>
-  <summary><b>🔗 Snapshot</b></summary>
-  Provide snapshot screen to easily compare the performance in different times.
+<details open>
+  <summary><b>🔗 Snapshots</b></summary>
+  The system offers a flexible snapshot feature, allowing you to easily create performance snapshots for any time period (down to the minute), making it convenient to compare and analyze system metrics across different time dimensions.
   </details>
 
-<details>
-  <summary><b>🤖 Sql tuning</b></summary>
-  Provide sql tuning advice . <a href="https://huangkj.com/">Learn more</a>.
+<details open>
+  <summary><b>🚀 SQL Tuning</b></summary>
+  Provides detailed display and analysis of SQL execution plans, combined with an intelligent analysis engine, to offer practical and effective tuning advice. <a href="https://www.dbmonitor.site/docs/">Learn more</a>.
   </details>
+
+<details open>
+  <summary><b>🤖 AWR Reports</b></summary>
+  You can easily create and manage AWR snapshots through the graphical interface, without needing to write complex SQL or command-line statements. The system can also integrate with your chosen Large Language Model to perform in-depth analysis of AWR reports and provide professional performance optimization suggestions. <a href="https://www.dbmonitor.site/docs/">Learn more</a>.
+</details>
+
+<details open>
+  <summary><b>🧠 Custom AI</b></summary>
+  The system has built-in support for various mainstream Large Language Model (LLM) interfaces. Simply configure the model's API address and key to gain powerful AI-assisted analysis capabilities, improving the efficiency of problem diagnosis and optimization. <a href="https://www.dbmonitor.site/docs/">Learn more</a>.
+</details>
   
-## Latest release
+## Latest Version
 
-🎉 OraMonitor v1.0.1 plan released in Jan 2025!.
+🎉 OraMonitor v1.0.1 released in January 2025
 
-## Installation
-
-OraMonitor can run many modern operating systems, such as Windows, Linux and Mac
-
-### Quick start
-
-#### Installing on Windows
-We use the jpackage tool to produce a Java application image that includes all the necessary dependencies.
-It will be able to produce a native package in a platform-specific format, such as an exe on Windows or a dmg on macOS. So you can double click the oramonitor.exe to run the app.
-
-#### Installing on Linux
-We provide deb package on ubuntu system and rpm package on redhat/centos system, so you can use dpkg -i oramonitor.deb on ubuntu or rpm -ivh oramonitor.rpm to install the app,the install directory is /opt/oramonitor/,you can use jar -jar command to run the app
-
-#### Installing on Mac
-On mac system,we provide dmp package to install the app
-
-## Landscapes
-
-<p align="center">
-<br/><br/>
-<img src="documents/images/logo.png" width="150" alt=""/>&nbsp;&nbsp;<img src="https://huangkj.com/images/log.png" width="200"/>&nbsp;&nbsp;
-<br/><br/>
-OraMonitor is a performance monitor of database.
-</p>
+🎉 OraMonitor v2.0.0 released in August 2025
