@@ -20,24 +20,24 @@
       <td width="50%" align="center"><b>活动负载信息</b></td>
   </tr>
   <tr>
-     <td><img src="./images/dashboard.png" alt="仪表板"/></td>
-     <td><img src="./images/activity_load_info.png" alt="活动负载信息"/></td>
+     <td><img src="./images/dashboard_zh.png" alt="仪表板"/></td>
+     <td><img src="./images/activity_load_info_zh.png" alt="活动负载信息"/></td>
   </tr>
   <tr>
       <td width="50%" align="center"><b>顶级SQL监控</b></td>
       <td width="50%" align="center"><b>SQL调优</b></td>
   </tr>
   <tr>
-     <td><img src="./images/active_sql.png" alt="顶级SQL监控"/></td>
-     <td><img src="./images/sql_tuning.png" alt="SQL调优"/></td>
+     <td><img src="./images/active_sql_zh.png" alt="顶级SQL监控"/></td>
+     <td><img src="./images/sql_tuning_zh.png" alt="SQL调优"/></td>
   </tr>
   <tr>
       <td width="50%" align="center"><b>AWR报表</b></td>
       <td width="50%" align="center"><b>自定义AI</b></td>
   </tr>
   <tr>
-     <td><img src="./images/awr_report.png" alt="AWR报表"/></td>
-     <td><img src="./images/custome_ai.png" alt="自定义AI"/></td>
+     <td><img src="./images/awr_report_zh.png" alt="AWR报表"/></td>
+     <td><img src="./images/custome_ai_zh.png" alt="自定义AI"/></td>
   </tr>
 </table>
 
