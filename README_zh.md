@@ -1,18 +1,18 @@
 <p align="center">
-<a href="https://www.dbmonitor.site/"><img src="/documents/images/favicon.svg" alt="banner" width="200px"></a>
+<a href="https://dbmonitor.online/"><img src="/documents/images/favicon.svg" alt="banner" width="200px"></a>
 </p>
 
 <p align="center">
-<b>轻量级 Oracle 性能监控工具</b>
+<b>轻量级数据库性能监控工具</b>
 </p>
 
 ---
 
-## OraMonitor
+## DbMonitor
 
-[OraMonitor](https://www.dbmonitor.site) 是一款轻量级的 Oracle 性能监控工具。它能实时洞察数据库的系统负载，包括：按等待事件排序的顶级SQL、顶级等待事件、活跃会话详情、会话阻塞分析，并通过图形化界面直观展示各项性能指标。
+[DbMonitor](https://dbmonitor.online) 是一款轻量级的数据库性能监控工具。它能实时洞察数据库的系统负载，包括：按等待事件排序的顶级SQL、顶级等待事件、活跃会话详情、会话阻塞分析，并通过图形化界面直观展示各项性能指标。
 
-以下是 OraMonitor 的功能概览。欲了解更多详情，请访问我们的[官方文档](https://www.dbmonitor.site/docs/)。
+以下是 DbMonitor 的功能概览。欲了解更多详情，请访问我们的[官方文档](https://dbmonitor.online/docs/)。
 
 <table>
   <tr>
@@ -45,7 +45,7 @@
 
 <details open>
   <summary><b>🕸 总览</b></summary>
-  OraMonitor 是一款轻量级的 Oracle 性能监控工具。它能够实时监控系统负载，通过图形化界面清晰地展示等待事件，帮助您快速定位性能瓶颈。您可以监控顶级SQL、等待事件、活跃会话和会话阻塞等关键指标。此外，它还支持查看和分析SQL执行计划、管理AWR快照，并能集成各大语言模型（LLM）为您提供智能化的调优建议。 <a href="https://www.dbmonitor.site/docs/">了解更多</a>。
+  DbMonitor 是一款轻量级的数据库性能监控工具。它能够实时监控系统负载，通过图形化界面清晰地展示等待事件，帮助您快速定位性能瓶颈。您可以监控顶级SQL、等待事件、活跃会话和会话阻塞等关键指标。此外，它还支持查看和分析SQL执行计划、管理AWR快照，并能集成各大语言模型（LLM）为您提供智能化的调优建议。 <a href="https://dbmonitor.online/docs/">了解更多</a>。
   </details>
 
 <details open>
@@ -55,21 +55,21 @@
 
 <details open>
   <summary><b>🚀 SQL调优</b></summary>
-  提供详细的 SQL 执行计划展示与分析功能，并结合智能分析引擎，为您提供切实可行的调优建议。 <a href="https://www.dbmonitor.site/docs/">了解更多</a>。
+  提供详细的 SQL 执行计划展示与分析功能，并结合智能分析引擎，为您提供切实可行的调优建议。 <a href="https://dbmonitor.online/docs/">了解更多</a>。
   </details>
 
 <details open>
   <summary><b>🤖 AWR报表</b></summary>
-  您可以在图形化界面中轻松创建和管理 AWR 快照，无需编写复杂的 SQL 或命令行。同时，系统能够集成您选择的大语言模型，对 AWR 报告进行深度分析并提供专业的性能优化建议。 <a href="https://www.dbmonitor.site/docs/">了解更多</a>。
+  您可以在图形化界面中轻松创建和管理 AWR 快照，无需编写复杂的 SQL 或命令行。同时，系统能够集成您选择的大语言模型，对 AWR 报告进行深度分析并提供专业的性能优化建议。 <a href="https://dbmonitor.online/docs/">了解更多</a>。
 </details>
 
 <details open>
   <summary><b>🧠 自定义AI</b></summary>
-  系统内置了对多种主流大语言模型（LLM）的接口支持。您只需简单配置模型的API地址和密钥，即可获得强大的AI辅助分析能力，提升问题诊断和优化的效率。 <a href="https://www.dbmonitor.site/docs/">了解更多</a>。
+  系统内置了对多种主流大语言模型（LLM）的接口支持。您只需简单配置模型的API地址和密钥，即可获得强大的AI辅助分析能力，提升问题诊断和优化的效率。 <a href="https://dbmonitor.online/docs/">了解更多</a>。
 </details>
   
-## 最新版本
+## 版本历史
 
-🎉 OraMonitor v1.0.1版本发布于2025年1月
-
-🎉 OraMonitor v2.0.0版本发布于2025年8月
+- 🎉 DbMonitor v1.0.1 版本发布于2025年1月
+- 🎉 DbMonitor v2.0.0 版本发布于2025年8月
+- 🎉 DbMonitor v3.0.0 版本发布于2026年8月

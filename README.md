@@ -1,18 +1,18 @@
 <p align="center">
-<a href="https://www.dbmonitor.site/"><img src="/documents/images/favicon.svg" alt="banner" width="200px"></a>
+<a href="https://dbmonitor.online/"><img src="/documents/images/favicon.svg" alt="banner" width="200px"></a>
 </p>
 
 <p align="center">
-<b>A Lightweight Oracle Performance Monitoring Tool</b>
+<b>A Lightweight Database Performance Monitoring Tool</b>
 </p>
 
 ---
 
-## OraMonitor
+## DbMonitor
 
-[OraMonitor](https://www.dbmonitor.site) is a lightweight Oracle performance monitoring tool. It provides real-time insights into the database system load, including top SQL sorted by wait events, top wait events, active session details, and session blocking analysis, all visualized through an intuitive graphical interface.
+[DbMonitor](https://dbmonitor.online) is a lightweight database performance monitoring tool. It provides real-time insights into the database system load, including top SQL sorted by wait events, top wait events, active session details, and session blocking analysis, all visualized through an intuitive graphical interface.
 
-Below is an overview of OraMonitor's features. For more details, please visit our [official documentation](https://www.dbmonitor.site/docs/).
+Below is an overview of DbMonitor's features. For more details, please visit our [official documentation](https://dbmonitor.online/docs/).
 
 <table>
   <tr>
@@ -45,7 +45,7 @@ Below is an overview of OraMonitor's features. For more details, please visit ou
 
 <details open>
   <summary><b>🕸 Overview</b></summary>
-  OraMonitor is a lightweight Oracle performance monitoring tool. It monitors system load in real-time and clearly displays wait events through a graphical interface, helping you quickly identify performance bottlenecks. You can monitor key metrics such as top SQL, wait events, active sessions, and session blocking. Additionally, it supports viewing and analyzing SQL execution plans, managing AWR snapshots, and integrating with major Large Language Models (LLMs) to provide intelligent tuning recommendations. <a href="https://www.dbmonitor.site/docs/">Learn more</a>.
+  DbMonitor is a lightweight database performance monitoring tool. It monitors system load in real-time and clearly displays wait events through a graphical interface, helping you quickly identify performance bottlenecks. You can monitor key metrics such as top SQL, wait events, active sessions, and session blocking. Additionally, it supports viewing and analyzing SQL execution plans, managing AWR snapshots, and integrating with major Large Language Models (LLMs) to provide intelligent tuning recommendations. <a href="https://dbmonitor.online/docs/">Learn more</a>.
   </details>
 
 <details open>
@@ -55,21 +55,21 @@ Below is an overview of OraMonitor's features. For more details, please visit ou
 
 <details open>
   <summary><b>🚀 SQL Tuning</b></summary>
-  Provides detailed display and analysis of SQL execution plans, combined with an intelligent analysis engine, to offer practical and effective tuning advice. <a href="https://www.dbmonitor.site/docs/">Learn more</a>.
+  Provides detailed display and analysis of SQL execution plans, combined with an intelligent analysis engine, to offer practical and effective tuning advice. <a href="https://dbmonitor.online/docs/">Learn more</a>.
   </details>
 
 <details open>
   <summary><b>🤖 AWR Reports</b></summary>
-  You can easily create and manage AWR snapshots through the graphical interface, without needing to write complex SQL or command-line statements. The system can also integrate with your chosen Large Language Model to perform in-depth analysis of AWR reports and provide professional performance optimization suggestions. <a href="https://www.dbmonitor.site/docs/">Learn more</a>.
+  You can easily create and manage AWR snapshots through the graphical interface, without needing to write complex SQL or command-line statements. The system can also integrate with your chosen Large Language Model to perform in-depth analysis of AWR reports and provide professional performance optimization suggestions. <a href="https://dbmonitor.online/docs/">Learn more</a>.
 </details>
 
 <details open>
   <summary><b>🧠 Custom AI</b></summary>
-  The system has built-in support for various mainstream Large Language Model (LLM) interfaces. Simply configure the model's API address and key to gain powerful AI-assisted analysis capabilities, improving the efficiency of problem diagnosis and optimization. <a href="https://www.dbmonitor.site/docs/">Learn more</a>.
+  The system has built-in support for various mainstream Large Language Model (LLM) interfaces. Simply configure the model's API address and key to gain powerful AI-assisted analysis capabilities, improving the efficiency of problem diagnosis and optimization. <a href="https://dbmonitor.online/docs/">Learn more</a>.
 </details>
   
-## Latest Version
+## Release History
 
-🎉 OraMonitor v1.0.1 released in January 2025
-
-🎉 OraMonitor v2.0.0 released in August 2025
+- 🎉 DbMonitor v1.0.1 released in January 2025
+- 🎉 DbMonitor v2.0.0 released in August 2025
+- 🎉 DbMonitor v3.0.0 released in August 2026
