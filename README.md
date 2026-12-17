@@ -70,6 +70,23 @@ Below is an overview of DbMonitor's features. For more details, please visit our
   
 ## Release History
 
-- 🎉 DbMonitor v1.0.1 released in January 2025
-- 🎉 DbMonitor v2.0.0 released in August 2025
-- 🎉 DbMonitor v3.0.0 released in August 2026
+### v3.0.0 — August 2026
+
+- Multi-database monitoring: Oracle, MySQL, PostgreSQL and OceanBase with dynamic JDBC driver detection and download
+- Config-driven metric collection engine (`MetricCollectionEngine`), Flyway-seeded metric templates and Metrics Admin customization
+- Unified alerting: multi-connection and multi-dimension rules, sustained conditions, multi-level severity, recovery conditions, email/Webhook/SMS channels, alert history and inbox
+- RBAC users/roles/permissions with audit log; hybrid database-backed i18n with six languages
+- Expanded Oracle/MySQL diagnostics, SQL tuning and AI assistant
+
+### v2.0.0 — August 2025
+
+- New Vue 3 + Pinia + Element Plus web UI delivered through an Electron desktop shell
+- Spring Boot 3.5 backend with JWT login/captcha, refresh token, token cache, database user management and Flyway migrations
+- Spring AI integration, AI provider switching, AI assistant and AWR report APIs
+- Native-image/AOT reflection tuning, Quartz email tasks and RPM/DEB packaging
+
+### v1.x — February 2024 – January 2025
+
+- **v1.0.0 (Feb 2024)**: preview release of the Oracle desktop monitor (OraMonitor) — active load/sessions, Top SQL, wait events, blocking/expensive SQL, SQL tuning and snapshot comparison
+- **v1.0.1 (Mar 2024)**: progress bar and button display fixes
+- **v1.0.2 (Jan 2025)**: JCEF/ADDM improvements, i18n, SQLite WAL/batch optimization, registration/activation, OAuth2 and Swing UI optimizations

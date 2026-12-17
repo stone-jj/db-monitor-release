@@ -70,6 +70,23 @@
   
 ## 版本历史
 
-- 🎉 DbMonitor v1.0.1 版本发布于2025年1月
-- 🎉 DbMonitor v2.0.0 版本发布于2025年8月
-- 🎉 DbMonitor v3.0.0 版本发布于2026年8月
+### v3.0.0 — 2026年8月
+
+- 多数据库监控：支持 Oracle、MySQL、PostgreSQL、OceanBase，动态 JDBC 驱动自动检测与下载
+- 配置化指标采集引擎（`MetricCollectionEngine`）、Flyway 种子化指标模板与 Metrics Admin 自定义管理
+- 统一告警系统：多连接/多维度规则、持续时长条件、多级阈值、恢复条件、邮件/Webhook/短信通知、告警历史与告警中心
+- RBAC 用户/角色/权限与审计日志；基于数据库的混合国际化，支持 6 种语言
+- 扩展 Oracle/MySQL 诊断、SQL 调优与 AI 助手
+
+### v2.0.0 — 2025年8月
+
+- 全新 Vue 3 + Pinia + Element Plus Web 界面，通过 Electron 桌面外壳交付
+- Spring Boot 3.5 后端：JWT 登录/验证码、刷新 Token、Token 缓存、数据库用户管理与 Flyway 迁移
+- 集成 Spring AI、AI 供应商切换、AI 助手与 AWR 报告接口
+- Native Image/AOT 反射配置、Quartz 邮件任务与 RPM/DEB 安装包
+
+### v1.x — 2024年2月 – 2025年1月
+
+- **v1.0.0（2024年2月）**：Oracle 桌面监控工具 OraMonitor 预览版——活动负载/会话、Top SQL、等待事件、阻塞/高开销 SQL、SQL 调优与快照对比
+- **v1.0.1（2024年3月）**：进度条与按钮显示修复
+- **v1.0.2（2025年1月）**：JCEF/ADDM 改进、国际化、SQLite WAL/批量优化、注册激活、OAuth2 与 Swing UI 优化
