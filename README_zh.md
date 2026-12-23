@@ -70,6 +70,15 @@
   
 ## 版本历史
 
+### v4.0.0 — 2026年12月
+
+- 升级到 JDK 25、Spring Boot 4.2.1 与 Spring Cloud 2026.0.1
+- JSON 处理迁移到 Jackson 3（`tools.jackson`）
+- 适配 Spring Boot 4 下的 Hibernate 7、Spring Security 7、MyBatis-Plus、dynamic-datasource、Druid 与 Springdoc
+- 通过移除未使用依赖和清理 native 元数据，将 GraalVM native 镜像从约 304 MB 降到约 259 MB
+- 修复 Hibernate 7 native 反射元数据，并验证 health、验证码与登录接口
+- 使用 Electron 45.8.2 重新构建桌面端，Windows 安装包约 203 MB，内置 v4.0.0 native 后端
+
 ### v3.0.0 — 2026年8月
 
 - 多数据库监控：支持 Oracle、MySQL、PostgreSQL、OceanBase，动态 JDBC 驱动自动检测与下载

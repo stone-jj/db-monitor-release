@@ -70,6 +70,15 @@ Below is an overview of DbMonitor's features. For more details, please visit our
   
 ## Release History
 
+### v4.0.0 — December 2026
+
+- Upgraded to JDK 25, Spring Boot 4.2.1 and Spring Cloud 2026.0.1
+- Migrated JSON processing to Jackson 3 (`tools.jackson`)
+- Adapted Hibernate 7, Spring Security 7, MyBatis-Plus, dynamic-datasource, Druid and Springdoc to Spring Boot 4
+- Reduced the GraalVM native image from ~304 MB to ~259 MB by removing unused dependencies and cleaning native metadata
+- Fixed Hibernate 7 native reflection metadata and verified health, captcha and login APIs
+- Rebuilt the Electron desktop app with Electron 45.8.2; the Windows installer is ~203 MB with the v4.0.0 native backend embedded
+
 ### v3.0.0 — August 2026
 
 - Multi-database monitoring: Oracle, MySQL, PostgreSQL and OceanBase with dynamic JDBC driver detection and download
