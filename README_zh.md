@@ -3,81 +3,72 @@
 </p>
 
 <p align="center">
-<b>轻量级数据库性能监控工具</b>
+<b>多数据库性能监控与诊断桌面工具，内置 AI 助手</b>
 </p>
 
 ---
 
 ## DbMonitor
 
-[DbMonitor](https://dbmonitor.online) 是一款轻量级的数据库性能监控工具。它能实时洞察数据库的系统负载，包括：按等待事件排序的顶级SQL、顶级等待事件、活跃会话详情、会话阻塞分析，并通过图形化界面直观展示各项性能指标。
+[DbMonitor](https://dbmonitor.online) 是一款轻量级的多数据库性能监控与诊断工具。它为 Oracle、MySQL、PostgreSQL、OceanBase 提供统一的控制台：实时洞察系统负载，包括按等待事件排序的顶级 SQL、顶级等待事件、活跃会话详情、会话阻塞分析，并通过图形化界面直观展示各项性能指标。内置的 AI 助手可接入你选择的大语言模型，用自然语言帮助你诊断问题、调优 SQL。
 
-以下是 DbMonitor 的功能概览。欲了解更多详情，请访问我们的[官方文档](https://dbmonitor.online/docs/)。
+自 v4.0.0 起，DbMonitor 提供 **免费版（Free）** 与 **专业版（Pro）** 两个版本：免费版可永久免费使用（含 AI 助手基础对话），专业版按机器一次性买断，解锁不限连接、深度诊断、高级 AI、巡检增强与多用户等高级能力。完整对比与价格请查看 [License 与购买](https://dbmonitor.online/docs/zh/license)。
 
-<table>
-  <tr>
-      <td width="50%" align="center"><b>仪表板</b></td>
-      <td width="50%" align="center"><b>活动负载信息</b></td>
-  </tr>
-  <tr>
-     <td><img src="/documents/images/dashboard_zh.png" alt="仪表板"/></td>
-     <td><img src="/documents/images/activity_load_info_zh.png" alt="活动负载信息"/></td>
-  </tr>
-  <tr>
-      <td width="50%" align="center"><b>顶级SQL监控</b></td>
-      <td width="50%" align="center"><b>SQL调优</b></td>
-  </tr>
-  <tr>
-     <td><img src="/documents/images/active_sql_zh.png" alt="顶级SQL监控"/></td>
-     <td><img src="/documents/images/sql_tuning_zh.png" alt="SQL调优"/></td>
-  </tr>
-  <tr>
-      <td width="50%" align="center"><b>AWR报表</b></td>
-      <td width="50%" align="center"><b>自定义AI</b></td>
-  </tr>
-  <tr>
-     <td><img src="/documents/images/awr_report_zh.png" alt="AWR报表"/></td>
-     <td><img src="/documents/images/custome_ai_zh.png" alt="自定义AI"/></td>
-  </tr>
-</table>
+## 核心功能
 
-## 功能特性
+- **实时排障**：在一个工作台查看活跃会话、阻塞关系、长事务、临时/回滚空间与长操作，支持会话详情、终止会话（Kill）和自动刷新。
+- **风险中心**：统一汇总告警、发现与 Radar、变更事件，按严重度（P0/P1/P2）分级，支持查看证据、事件经过、相关发现与建议 SQL；告警收件箱集中处理告警。
+- **日常巡检**：手动或定时执行健康检查，输出评分与巡检报告，支持评分设置、巡检覆盖分析与 PDF 报告（Pro）。
+- **健康与洞察**：健康拓扑展示主备角色与同步状态；容量规划提供容量预测与增长分析（Pro）；SQL 洞察展示新 SQL、Top 变化等（Pro）。
+- **SQL 工作区**：围绕 SQL ID 聚合 SQL 文本、执行历史、执行计划、等待历史、对象、ASH 样本、绑定变量、会话与调优；支持只读查询与 SQL Tuning Advisor。
+- **AWR / ADDM 诊断**：Oracle 专属。支持 AWR 快照管理、AWR 报告生成与 HTML/Text 查看、基线对比；Pro 提供报告导入、根因图、证据图、ASH 归因、诊断发现、ADDM 分析、趋势/导出与性能诊断页。
+- **AI 助手**：接入主流大语言模型或本地/私有模型。免费版提供 AI 助手基础对话（在“系统设置 → 自定义 AI”配置自己的模型/API Key，多轮会话、流式回答、推荐问题、模型选择）；专业版提供高级 AI，包括 AI 调查（Investigate）、发现/信号上的 AI 修复方案、AI 知识库、助手内 SQL 执行/高权限 SQL 审批、AI 对话报告导出、AI 调优、AWR AI 分析与 InnoDB AI 分析等。进行高级 AI 分析时，默认本地/私有模型可接收完整 AWR，公网模型仅发送 L0 脱敏证据。
+- **多库支持**：统一管理 Oracle、MySQL、PostgreSQL、OceanBase，首次连接新数据库类型时自动识别并下载所需 JDBC 驱动。
+- **告警与系统设置**：告警规则、通知渠道、维护窗口、告警历史；仪表盘与自定义指标、驱动模板、AWR 设置、巡检设置、用户与权限管理等。
 
-<details open>
-  <summary><b>🕸 总览</b></summary>
-  DbMonitor 是一款轻量级的数据库性能监控工具。它能够实时监控系统负载，通过图形化界面清晰地展示等待事件，帮助您快速定位性能瓶颈。您可以监控顶级SQL、等待事件、活跃会话和会话阻塞等关键指标。此外，它还支持查看和分析SQL执行计划、管理AWR快照，并能集成各大语言模型（LLM）为您提供智能化的调优建议。 <a href="https://dbmonitor.online/docs/">了解更多</a>。
-  </details>
+## 产品截图
 
-<details open>
-  <summary><b>🔗 快照</b></summary>
-  系统提供灵活的快照功能，您可以轻松创建基于任意时间段（精确到分钟）的性能快照，便于在不同时间维度下对比和分析系统指标。
-  </details>
+| | |
+|---|---|
+| **全局总览** | **多数据库连接** |
+| ![全局总览](/documents/images/product-overview.png) | ![多数据库连接](/documents/images/product-connections.png) |
+| **实时排障** | **风险中心** |
+| ![实时排障](/documents/images/product-live-activity.png) | ![风险中心](/documents/images/product-risk-center.png) |
+| **日常巡检** | **SQL 工作区** |
+| ![日常巡检](/documents/images/product-inspection.png) | ![SQL 工作区](/documents/images/product-sql-workspace.png) |
+| **AWR 报表** | **AI 助手** |
+| ![AWR 报表](/documents/images/product-awr.png) | ![AI 助手](/documents/images/product-ai.png) |
 
-<details open>
-  <summary><b>🚀 SQL调优</b></summary>
-  提供详细的 SQL 执行计划展示与分析功能，并结合智能分析引擎，为您提供切实可行的调优建议。 <a href="https://dbmonitor.online/docs/">了解更多</a>。
-  </details>
+## 免费版与专业版
 
-<details open>
-  <summary><b>🤖 AWR报表</b></summary>
-  您可以在图形化界面中轻松创建和管理 AWR 快照，无需编写复杂的 SQL 或命令行。同时，系统能够集成您选择的大语言模型，对 AWR 报告进行深度分析并提供专业的性能优化建议。 <a href="https://dbmonitor.online/docs/">了解更多</a>。
-</details>
+| | 免费版 Free | 专业版 Pro |
+|---|---|---|
+| 价格 | US$0，永久免费 | US$99 一次性买断（每台机器），含 1 年更新与维护；可选续费 US$39/年 |
+| 监控连接 | 最多 3 个活跃监控连接 | 不限连接数（一个 License 对应一台运行机器） |
+| 告警 | 最多 5 条基础规则，邮件/Webhook 渠道，告警收件箱 | 不限规则数、短信渠道、维护窗口、失败重试、长期告警历史 |
+| 深度诊断 | 基础监控、基础 AWR HTML/Text 报告、基础 InnoDB 状态 | AWR/ADDM 深度诊断、声明式规则引擎、ML 异常评分 |
+| AI | AI 助手基础对话（自带模型/API Key：多轮会话、流式回答、推荐问题、模型选择、AI 源配置） | 高级 AI：AI 调查（Investigate）、发现/信号上的 AI 修复方案、AI 知识库、助手内 SQL 执行/高权限 SQL 审批、AI 对话报告导出、AI 调优、AWR AI 分析、InnoDB AI 分析等 |
+| 巡检 | 手动单次健康检查与基础巡检页面 | 定时巡检、评分/覆盖分析、PDF 巡检报告 |
+| SQL | SQL 详情、只读查询、执行计划查看、SQL Tuning Advisor 调用与报告查看 | 执行计划历史与回归、Profiles & Baselines、强制匹配、计划 Advisor |
+| 洞察 | 基础图表 | 容量预测、洞察/趋势、风险雷达、容量建议、SQL 仓库洞察 |
+| 用户与安全 | 单本地管理员 | 多用户、角色权限、审计日志 |
+| 数据保留 | 原始快照 3 天、SQL 统计 7 天、1 分钟汇总 30 天、1 小时汇总 180 天、分析与审计/告警历史/通知 30 天 | 原始快照 7 天、SQL 统计 14 天、1 分钟汇总 90 天、1 小时汇总 365 天、分析与审计/告警历史/通知 365 天 |
 
-<details open>
-  <summary><b>🧠 自定义AI</b></summary>
-  系统内置了对多种主流大语言模型（LLM）的接口支持。您只需简单配置模型的API地址和密钥，即可获得强大的AI辅助分析能力，提升问题诊断和优化的效率。 <a href="https://dbmonitor.online/docs/">了解更多</a>。
-</details>
-  
+> 不续费仍可永久使用已购版本，续费仅用于解锁后续新功能与升级支持。详见 [License 与购买](https://dbmonitor.online/docs/zh/license)。
+
 ## 版本历史
 
 ### v4.0.0 — 2026年12月
 
-- 升级到 JDK 25、Spring Boot 4.2.1 与 Spring Cloud 2026.0.1
-- JSON 处理迁移到 Jackson 3（`tools.jackson`）
-- 适配 Spring Boot 4 下的 Hibernate 7、Spring Security 7、MyBatis-Plus、dynamic-datasource、Druid 与 Springdoc
-- 通过移除未使用依赖和清理 native 元数据，将 GraalVM native 镜像从约 304 MB 降到约 259 MB
-- 修复 Hibernate 7 native 反射元数据，并验证 health、验证码与登录接口
-- 使用 Electron 45.8.2 重新构建桌面端，Windows 安装包约 203 MB，内置 v4.0.0 native 后端
+- **免费版 / 专业版**：新增 Free 与 Pro 双版本，支持离线签名 License（机器码 + 导入签名 License）与在线激活
+- **实时排障工作台**：活跃会话、阻塞、长事务、临时/回滚空间、长操作统一视图，支持终止会话与自动刷新
+- **风险中心**：统一发现/事件与告警收件箱，按 P0/P1/P2 分级，展示证据、事件经过、相关发现与建议 SQL
+- **日常巡检**：手动/定时巡检、健康评分、评分设置、巡检覆盖分析、基础导出与 PDF 巡检报告
+- **健康与洞察**：健康拓扑（主备、Data Guard、延迟）、容量规划、SQL 洞察
+- **SQL 工作区与调优**：SQL 详情、执行历史、执行计划与等待历史、Profiles & Baselines、计划历史与回归、SQL Tuning Advisor
+- **AWR / ADDM 深度诊断**：报告导入、根因图、证据图、ASH 归因、诊断发现、ADDM 分析、性能诊断页；声明式规则引擎与 ML 异常评分
+- **AI 助手**：新增内置 AI 助手；免费版提供基础对话（配置自己的模型/API Key，多轮会话、流式回答、推荐问题、模型选择）；专业版提供 AI 调查、发现/信号上的 AI 修复方案、AI 知识库、助手内 SQL 执行/高权限 SQL 审批、AI 对话报告导出、AI 调优、AWR AI 分析与 InnoDB AI 分析等高级能力，并支持公网模型 L0 脱敏
+- **平台升级**：JDK 25、Spring Boot 4.2.1、Spring Cloud 2026.0.1、Jackson 3；GraalVM native 镜像体积由约 304MB 降至约 259MB；Electron 45.8.2 桌面端；下载产物附带 SHA-256 校验值
 
 ### v3.0.0 — 2026年8月
 

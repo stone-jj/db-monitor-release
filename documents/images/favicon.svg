@@ -1,16 +1,20 @@
-<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-  <!-- Body -->
-  <rect x="50" y="70" width="100" height="80" rx="30" ry="30" fill="#967969" />
-  <!-- Head -->
-  <circle cx="130" cy="90" r="30" fill="#967969" />
-  <rect x="120" y="60" width="20" height="30" fill="#967969" />
-  <!-- Eye -->
-  <circle cx="135" cy="80" r="4" fill="black" />
-  <!-- Ear -->
-  <circle cx="110" cy="70" r="10" fill="#846c5b" />
-  <!-- Nose -->
-  <rect x="145" y="90" width="10" height="5" rx="2" ry="2" fill="#6b564a" />
-  <!-- Legs -->
-  <rect x="65" y="140" width="15" height="20" rx="5" ry="5" fill="#846c5b" />
-  <rect x="115" y="140" width="15" height="20" rx="5" ry="5" fill="#846c5b" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="DbMonitor">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#eef2f6"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="13.25" fill="none" stroke="#d5dee8" stroke-width="1.5"/>
+  <ellipse cx="12.5" cy="25.5" rx="5.4" ry="4.6" fill="#b69669" stroke="#2d2319" stroke-width="1.5"/>
+  <ellipse cx="35.5" cy="25.5" rx="5.4" ry="4.6" fill="#b69669" stroke="#2d2319" stroke-width="1.5"/>
+  <ellipse cx="12.5" cy="25.6" rx="2.3" ry="1.9" fill="#8b6d4b"/>
+  <ellipse cx="35.5" cy="25.6" rx="2.3" ry="1.9" fill="#8b6d4b"/>
+  <path d="M7 55V36.5C7 26 13.4 19 24 19s17 7 17 17.5V55Z" fill="#c4a57a" stroke="#2d2319" stroke-width="1.5"/>
+  <rect x="16.5" y="31" width="15" height="11" rx="5.5" fill="#a1815d"/>
+  <circle cx="16.8" cy="28.5" r="1.7" fill="#2c241c"/>
+  <circle cx="31.2" cy="28.5" r="1.7" fill="#2c241c"/>
+  <path d="M22.2 33.8c0-.8 1.3-1.4 2.8-1.4s2.8.6 2.8 1.4c0 .7-.8 1.3-1.9 1.5l-.2 1.8h-1.4l-.2-1.8c-1.1-.2-1.9-.8-1.9-1.5Z" fill="#2c241c"/>
+  <path d="M25 36.8v4.1" fill="none" stroke="#2c241c" stroke-width="1.4" stroke-linecap="round"/>
+  <circle cx="24" cy="12.8" r="5.3" fill="#f5b942" stroke="#3b2e21" stroke-width="1.4"/>
+  <path d="M23.3 8.7c-1.9-.3-3.2-1.2-3.7-2.8 1.8-.2 3.2.5 4 1.9.9-1.3 2.3-1.9 3.8-1.6-.3 1.6-1.5 2.5-3.5 2.8Z" fill="#5b8c63" stroke="#3b2e21" stroke-width="1" stroke-linejoin="round"/>
+  <rect x="35.5" y="22.5" width="23" height="29" rx="3" fill="#1e293b" stroke="#0f172a" stroke-width="1.6"/>
+  <path d="M40.5 36h4l2-4 3 8 2-4h3" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="28" y="51.5" width="35.5" height="5" rx="2.5" fill="#94a3b8"/>
+  <path d="M30 52.5h29" fill="none" stroke="#e2e8f0" stroke-width="1" stroke-linecap="round" opacity=".7"/>
 </svg>
